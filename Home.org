@@ -1,0 +1,3 @@
+Welcome to the moom wiki!
+
+[[https://pxaka.tokyo/public/github.com/moom/demo1.gif]]
